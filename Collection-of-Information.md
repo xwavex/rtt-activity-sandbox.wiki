@@ -6,7 +6,7 @@ Using the following test cases grouped in test suites, I am going to examine the
 ## Test Suite: Message Processing
 
 ### Test Case 1: Continuous message processing?
-Can a component receive incoming messages while in ```updateHook()```
+Can a component receive incoming messages while in ```updateHook()```?
 
 ## Test Suite: Activity Semantics
 
