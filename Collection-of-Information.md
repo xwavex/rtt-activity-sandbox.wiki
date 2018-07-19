@@ -5,18 +5,19 @@ Using the following test cases grouped in test suites, I am going to examine the
 
 ## Test Suite: Message Processing
 
-### Test Case 1: Can a component receive incoming messages while in ```updateHook()```?
-
+### Test Case 1: Continuous message processing?
+Can a component receive incoming messages while in ```updateHook()```
 
 ## Test Suite: Activity Semantics
 
-### Test Case 1: All Components are triggered independently?
+### Test Case 1: All Components are triggered independently
 
-What happpens if a Master sequentially triggers the execution of multiple components, while each component has its own activity with frequency = 0 ?
+What happens if a Master sequentially triggers the execution of multiple components, while each component has its own activity with frequency = 0 ?
 * Do the components execute in sequence?
 * How are the messages received?
 
-### Test Case 2: All Components are triggred as slaves of the Master?
-What happpens if a Master sequentially triggers the execution of multiple components, while each component has a SlaveActivity tied to the Master's Activity?
+### Test Case 2: All Components are triggered as slaves of the Master
+
+What happens if a Master sequentially triggers the execution of multiple components, while each component has a SlaveActivity tied to the Master's Activity?
 * Do the components execute in sequence?
 * How are the messages received?
