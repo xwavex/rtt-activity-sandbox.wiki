@@ -24,3 +24,5 @@ They are executed in sequence as it can be seen in:
 https://github.com/xwavex/rtt-activity-sandbox/blob/verify-sequential-ms-exeuction/scripts/results/verify-sequential-ms-exeuction.pdf
 
 #### How are the messages received?
+Messages (core-overarching) can be received by components within the ```updateHook()``` and not only at the beginning, as one could have assumed. Since the docs do not seem to be clear. There it is stated that messages are processed by the ```ExecutionEngine```, which first processes messages and then calls the ```updateHook()```:
+https://github.com/xwavex/rtt-activity-sandbox/blob/verify-message-passing-ms/scripts/results/verify-message-passing-ms.pdf
