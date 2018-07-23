@@ -19,8 +19,8 @@ What happens if a Master sequentially triggers the execution of multiple compone
 ### Test Case 2: All Components are triggered as slaves of the Master
 
 What happens if a Master sequentially triggers the execution of multiple components, while each component has a SlaveActivity tied to the Master's Activity?
-* Do the components execute in sequence?
-They are executed in sequence es it can be seen in
+#### Do the components execute in sequence?
+They are executed in sequence as it can be seen in:
 https://github.com/xwavex/rtt-activity-sandbox/blob/verify-sequential-ms-exeuction/scripts/results/verify-sequential-ms-exeuction.pdf
 
-* How are the messages received?
+#### How are the messages received?
